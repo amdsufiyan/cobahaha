@@ -1,0 +1,1 @@
+import{j as a}from"./index.js";import{S as l}from"./StatusBadge.js";const r={paid:{label:"Perlu diproses",colorKey:"accentOrange"},shipped:{label:"Dikirim",colorKey:"accentPurple"},completed:{label:"Selesai",colorKey:"accentGreen"},cancelled:{label:"Dibatalkan",colorKey:"danger"}},t=({status:e})=>a.jsx(l,{status:e,config:r});export{t as S};

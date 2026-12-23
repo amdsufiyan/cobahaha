@@ -1,0 +1,1 @@
+const e={name:"dracula",label:"Dracula",type:"dark",bg:"#282A36",surface:"#343746",surfaceAlt:"#44475A",border:"#6272A4",text:"#F8F8F2",textMuted:"#BFBFD4",textDim:"#6272A4",accentPink:"#FF79C6",accentGreen:"#50FA7B",accentBlue:"#8BE9FD",accentOrange:"#FFB86C",accentPurple:"#BD93F9",accentYellow:"#F1FA8C",danger:"#FF5555",success:"#50FA7B"};export{e as default,e as dracula};

@@ -1,0 +1,1 @@
+import{r as c}from"./index.js";import{u as r}from"./useDebouncedValue.js";function l({query:t,onQueryChange:o,delayMs:f=300}){const[a,s]=c.useState(t),e=r(a,f);return c.useEffect(()=>{e!==t&&o(e)},[e]),c.useEffect(()=>{t!==e&&s(t)},[t]),{text:a,onChange:n=>s(n.target.value),clear:()=>{s(""),o("")}}}export{l as u};

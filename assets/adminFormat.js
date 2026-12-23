@@ -1,0 +1,1 @@
+const r=t=>new Date(t).toLocaleDateString("id-ID",{day:"numeric",month:"short",year:"numeric",hour:"2-digit",minute:"2-digit"});function i(t,e){return t.type==="boolean"?e?"Aktif":"Nonaktif":t.type==="percent"?`${String(e).replace(".",",")}%`:`Rp ${Number(e).toLocaleString("id-ID")}`}export{i as a,r as f};

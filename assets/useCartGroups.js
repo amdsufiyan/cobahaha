@@ -1,0 +1,1 @@
+import{an as u,r as p}from"./index.js";function h(e){const{getShopById:n}=u();return p.useMemo(()=>{const s=new Map;return e.forEach(o=>{const r=o.shopId??"unknown";s.has(r)||s.set(r,[]),s.get(r).push(o)}),Array.from(s.entries()).map(([o,r])=>({shopId:o,shop:n(o),items:r,subtotal:r.reduce((a,t)=>a+t.price*t.quantity,0)}))},[e,n])}export{h as u};

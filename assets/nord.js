@@ -1,0 +1,1 @@
+const e={name:"nord",label:"Nord",type:"dark",bg:"#2E3440",surface:"#3B4252",surfaceAlt:"#434C5E",border:"#4C566A",text:"#ECEFF4",textMuted:"#E5E9F0",textDim:"#D8DEE9",accentPink:"#B48EAD",accentGreen:"#A3BE8C",accentBlue:"#88C0D0",accentOrange:"#D08770",accentPurple:"#B48EAD",accentYellow:"#EBCB8B",danger:"#BF616A",success:"#A3BE8C"};export{e as default,e as nord};

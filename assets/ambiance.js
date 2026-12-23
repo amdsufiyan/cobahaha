@@ -1,0 +1,1 @@
+const e={name:"ambiance",label:"Ambiance",type:"dark",bg:"#12141C",surface:"#1A1D29",surfaceAlt:"#242837",border:"#333A4D",text:"#E8E9ED",textMuted:"#8891A8",textDim:"#5C6478",accentPink:"#E06C75",accentGreen:"#3FC48E",accentBlue:"#61AFEF",accentOrange:"#E5A16E",accentPurple:"#A377E0",accentYellow:"#E5C07B",danger:"#E06C75",success:"#3FC48E"};export{e as ambiance,e as default};

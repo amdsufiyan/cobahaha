@@ -1,0 +1,1 @@
+import{h as c,r as i}from"./index.js";import{u as l}from"./useAsyncAction.js";function x({fallbackError:n="Aksi gagal. Silakan coba lagi."}={}){const a=c(),[r,o]=i.useState(null),{run:e}=l(s=>s(),{fallbackError:n,onError:(s,t)=>a.error(t)});return{busyId:r,isBusy:s=>r===s,exec:async(s,t)=>{o(s);const u=await e(t);return o(null),u}}}export{x as u};

@@ -1,0 +1,1 @@
+import{j as o}from"./index.js";import{S as a}from"./StatusBadge.js";const r={pending:{label:"Diproses",colorKey:"accentOrange"},processed:{label:"Berhasil",colorKey:"accentGreen"},rejected:{label:"Ditolak",colorKey:"danger"}},c=({status:e})=>o.jsx(a,{status:e,config:r});export{c as W};

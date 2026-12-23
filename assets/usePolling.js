@@ -1,0 +1,1 @@
+import{r as n}from"./index.js";function s(r,{intervalMs:e=5e3,enabled:t=!0}={}){const u=n.useRef(r);u.current=r,n.useEffect(()=>{if(!t)return;const o=setInterval(()=>u.current(),e);return()=>clearInterval(o)},[e,t])}export{s as u};

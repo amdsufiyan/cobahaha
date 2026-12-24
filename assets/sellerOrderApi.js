@@ -1,1 +1,1 @@
-import{I as r}from"./index.js";const p={list:(e={limit:100})=>r.get("/api/seller/orders/",{params:e}),ship:e=>r.patch(`/api/seller/orders/${e}/ship/`),complete:e=>r.patch(`/api/seller/orders/${e}/complete/`)};export{p as s};
+import{p as r}from"./index.js";const s={list:(e={limit:100})=>r.get("/api/seller/orders/",{params:e}),ship:e=>r.patch(`/api/seller/orders/${e}/ship/`),complete:e=>r.patch(`/api/seller/orders/${e}/complete/`)};export{s};

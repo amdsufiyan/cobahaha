@@ -1,1 +1,1 @@
-const a=(t=0)=>`Rp ${Number(t||0).toLocaleString("id-ID")}`,o=t=>new Date(t).toLocaleDateString("id-ID",{day:"numeric",month:"short",year:"numeric"}),e=(t=0)=>Number(t||0).toLocaleString("id-ID");export{o as a,e as b,a as f};
+const a=(t=0)=>`Rp ${Number(t||0).toLocaleString("id-ID")}`,o=t=>new Date(t).toLocaleDateString("id-ID",{day:"numeric",month:"short",year:"numeric"}),e=(t=0)=>Number(t||0).toLocaleString("id-ID");export{e as a,o as b,a as f};
